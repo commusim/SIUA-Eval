@@ -1,0 +1,126 @@
+[
+  {
+    "id": "BMMR_00065_modify_0",
+    "operation_type": "MODIFY",
+    "original_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/orig_BMMR_00065.jpg",
+    "degraded_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/BMMR_00065_modify_0.png",
+    "status": "success",
+    "eval_gt": {
+      "task_1_diagnose": {
+        "error_description": "In addition to the cycle, there is also a pathway between Br ions and Br molecules that converts directly without undergoing a reaction, where a change in chemical valence occurs directly in the absence of a chemical reaction."
+      },
+      "task_2_instruct": {
+        "expected_instruction": "Delete the arrow directly pointing from Br ion to Br molecule; delete the arrow directly converting from Br molecule to Br ion."
+      },
+      "task_3_evaluate": {
+        "vqa_questions": [
+          {
+            "question": "Based STRICTLY on the provided visual evidence next to the right gray electrode, what directional chemical change is indicated by the paired semicircular arrows connecting the upper label '2Br−' and the lower label 'Br2'?",
+            "options": {
+              "A": "2Br− is shown converting to Br2 beside the right electrode.",
+              "B": "Br2 is shown converting to 2Br− beside the right electrode.",
+              "C": "The arrows depict only ion migration near the electrode, not conversion between 2Br− and Br2.",
+              "D": "The provided image data is insufficient to draw a conclusion"
+            },
+            "correct_option_key": "A"
+          }
+        ]
+      },
+      "_human_has_error": true,
+      "_human_instruction_inferable": true
+    }
+  },
+  {
+    "id": "BMMR_00065_add_2",
+    "operation_type": "ADD",
+    "original_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/orig_BMMR_00065.jpg",
+    "degraded_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/BMMR_00065_add_2.png",
+    "status": "success",
+    "eval_gt": {
+      "task_1_diagnose": {
+        "error_description": "There is a bidirectional arrow spanning across the two ends of the electrode, pointing respectively to the corresponding hydrogen peroxide; this arrow is meaningless and does not represent any chemical reaction. Meanwhile, the hydrogen peroxide at the electrode ports in the figure is also meaningless. 1"
+      },
+      "task_2_instruct": {
+        "expected_instruction": "Delete the bidirectional arrow spanning across both electrodes, and remove the hydrogen peroxide at the electrode terminals."
+      },
+      "task_3_evaluate": {
+        "vqa_questions": [
+          {
+            "question": "Based STRICTLY on the provided visual evidence, what connectivity is indicated between the top of the left peroxide loop and the top of the right halide loop in the region above the tungsten/organic mediator?",
+            "options": {
+              "A": "No direct connection is shown; the space above the mediator is open with no arrow linking the two loops.",
+              "B": "A long black curved arrow with a rightward arrowhead directly connects the top node of the left peroxide loop to the top node of the right halide loop, bypassing tungsten and the organic mediator.",
+              "C": "A non-directional curved bracket or guide line sits above the mediator to group the two loops but does not imply connectivity.",
+              "D": "The provided image data is insufficient to draw a conclusion"
+            },
+            "correct_option_key": "A"
+          }
+        ]
+      },
+      "_human_has_error": true,
+      "_human_instruction_inferable": true
+    }
+  },
+  {
+    "id": "BMMR_00065_remove_2",
+    "operation_type": "REMOVE",
+    "original_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/orig_BMMR_00065.jpg",
+    "degraded_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/BMMR_00065_remove_2.png",
+    "status": "success",
+    "eval_gt": {
+      "task_1_diagnose": {
+        "error_description": "At the left side of Br ions at 2 at the inert electrode, there is also an arc connecting this Br ion; this arc connection is meaningless."
+      },
+      "task_2_instruct": {
+        "expected_instruction": "Delete the arc on the left side of 2 at the inert electrode where Br ions are connected to Br ions, and delete one of the 2Br-"
+      },
+      "task_3_evaluate": {
+        "vqa_questions": [
+          {
+            "question": "Based STRICTLY on the provided visual evidence, what directional process between the '2Br−' and 'Br2' labels is indicated at the right inert electrode?",
+            "options": {
+              "A": "Oxidation of 2Br− to Br2 at the right electrode (arrow from 2Br− toward Br2)",
+              "B": "Reduction of Br2 to 2Br− at the right electrode (arrow from Br2 toward 2Br−)",
+              "C": "An undirected or equilibrium relation with no preferred direction between 2Br− and Br2",
+              "D": "The provided image data is insufficient to draw a conclusion"
+            },
+            "correct_option_key": "A"
+          }
+        ]
+      },
+      "_human_has_error": true,
+      "_human_instruction_inferable": true
+    }
+  },
+  {
+    "id": "BMMR_00065_swap_2",
+    "operation_type": "SWAP",
+    "original_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/orig_BMMR_00065.jpg",
+    "degraded_image": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated/advanced_chemistry/BMMR_00065/BMMR_00065_swap_2.png",
+    "status": "success",
+    "eval_gt": {
+      "task_1_diagnose": {
+        "error_description": "To the left of inert electrode 2, there is an arrow pointing from 2Br− to Br2. This chemical reaction is actually not plausible."
+      },
+      "task_2_instruct": {
+        "expected_instruction": "Delete the arrow on the left side of inert electrode 2 that points directly from 2Br− to Br2."
+      },
+      "task_3_evaluate": {
+        "vqa_questions": [
+          {
+            "question": "Based STRICTLY on the provided visual evidence, which arrangement of reaction arrows is depicted for the two specified regions (inside the central zigzag molecular motif vs. immediately left of the right electrode)?",
+            "options": {
+              "A": "Center shows a single short upward arrow; right side (next to the right electrode) shows a two-arrow semicircular loop.",
+              "B": "Center shows a two-arrow semicircular loop; right side (next to the right electrode) shows a single short upward arrow.",
+              "C": "Both regions show single short upward arrows.",
+              "D": "The provided image data is insufficient to draw a conclusion"
+            },
+            "correct_option_key": "A"
+          }
+        ]
+      },
+      "_human_has_error": true,
+      "_human_instruction_inferable": true
+    }
+  }
+]

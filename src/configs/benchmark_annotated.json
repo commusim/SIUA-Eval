@@ -1,0 +1,36 @@
+{
+  "project_name": "SCI-QEdit Benchmark Annotated Experiment",
+  "backend_mode": "api",
+
+  "paths": {
+    "input_images":  "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated",
+    "degraded_root": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated",
+    "improve_root":  "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated_improved",
+    "workdir_root":  "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated_improved/save_steps",
+    "global_manifest": "/mnt/shared-storage-user/liwenzhe/SCI-QEdit/outputs/benchmark_annotated_improved/global_manifest.json"
+  },
+
+  "strategy": {
+    "candidates_per_type": 3,
+    "max_final_samples": 4
+  },
+
+  "inference": {
+    "edit_steps": 50,
+    "cfg_scale": 5.5,
+    "temperature": 0.8,
+    "api_max_workers": 200,
+    "local_chat_batch_size": 32,
+    "local_edit_batch_size": 2
+  },
+
+  "model_config": {
+    "base_url": "Your-Base-url",
+    "api_key": "Your-API-Key",
+    "vl_model_name": "qwen3.6-plus",
+    "edit_model_name": "gemini-2.5-flash-image",
+    "eval_model_name": "gpt-5.2",
+    "clip_model": "/mnt/shared-storage-user/liwenzhe/my_model/clip-vit-large-patch14",
+    "scorer_model": "/mnt/shared-storage-user/liwenzhe/my_model/Q-Scorer/InternVL3.5-8B-hf"
+  }
+}

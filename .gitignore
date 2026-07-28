@@ -1,0 +1,65 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Distribution / packaging ────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Secrets / credentials ────────────────────────────────────────────────────
+.env
+.env.*
+*.key
+secrets.json
+api_config.json
+
+# ── IDE & editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Data & model weights ─────────────────────────────────────────────────────
+data/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+
+# ── Experiment outputs (keep structure, ignore large files) ──────────────────
+outputs/
+workdir/
+runs/
+logs/
+*.log
+
+# ── Dataset images and evaluation caches ────────────────────────────────────
+# (users download the dataset separately from HuggingFace)
+results/
+
+# ── DATA PIPELINE (private — dataset construction code) ─────────────────────
+data_pipeline/
+
+# ── Old source directory (pre-refactor) ──────────────────────────────────────
+src/

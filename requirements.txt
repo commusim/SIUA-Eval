@@ -1,0 +1,47 @@
+# ============================================================
+# SIUA — Core requirements (evaluation pipeline)
+# Install:  pip install -r requirements.txt
+# ============================================================
+
+# ── Image & data utilities ───────────────────────────────────
+Pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+tqdm>=4.65.0
+requests>=2.31.0
+
+# ── Deep learning ────────────────────────────────────────────
+# Install the CUDA-enabled build from https://pytorch.org
+torch>=2.1.0
+torchvision>=0.16.0
+
+# ── Transformers / Diffusers (for local model backends) ──────
+transformers>=4.45.0
+diffusers>=0.30.0
+accelerate>=0.27.0
+huggingface_hub>=0.24.0
+sentencepiece>=0.1.99
+tokenizers>=0.19.0
+safetensors>=0.4.0
+
+# ── Vision-Language model utilities ──────────────────────────
+# CLIP (for Task-3 CLIP score evaluation)
+ftfy>=6.1.0
+regex>=2023.0.0
+# openai/clip — install via:
+#   pip install git+https://github.com/openai/CLIP.git
+
+# ── Text similarity (Task-1 / Task-2 evaluation) ─────────────
+bert-score>=0.3.13
+openai>=1.30.0          # for LLM-based text metric (--text-metric llm)
+
+# ── Google Gemini API (edit backend) ─────────────────────────
+google-generativeai>=0.7.0
+
+# ── Optional: local editing model dependencies ───────────────
+# Uncomment the lines below only if you use local editing models
+# (requires 40GB+ VRAM per model)
+#
+# OmniGen2: pip install omnigen2
+# UniPic3:  pip install unipic3
+# BAGEL:    see https://github.com/ByteDance-Seed/BAGEL

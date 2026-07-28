@@ -1,0 +1,43 @@
+{
+  "_comment": "SIUA evaluation config — copy this file and fill in your own paths/keys",
+
+  "project_name": "SIUA Benchmark Evaluation",
+
+  "backend_mode": "api",
+
+  "paths": {
+    "_comment": "degraded_root: path to the downloaded SIUA dataset (metadata.json + images)",
+    "input_images":    "/path/to/siua_dataset",
+    "degraded_root":   "/path/to/siua_dataset",
+    "improve_root":    "/path/to/evaluation_outputs",
+    "workdir_root":    "/path/to/evaluation_outputs/workdir",
+    "global_manifest": "/path/to/evaluation_outputs/manifest.json"
+  },
+
+  "strategy": {
+    "candidates_per_type": 3,
+    "max_final_samples":   4
+  },
+
+  "inference": {
+    "edit_steps":              50,
+    "cfg_scale":               5.5,
+    "temperature":             0.8,
+    "api_max_workers":         32,
+    "local_chat_batch_size":   8,
+    "local_edit_batch_size":   2
+  },
+
+  "model_config": {
+    "_comment_api": "For api mode: set base_url, api_key, and model names",
+    "base_url":        "https://api.openai.com/v1",
+    "api_key":         "YOUR_API_KEY_HERE",
+    "vl_model_name":   "gpt-4o",
+    "edit_model_name": "gemini-2.5-flash-image",
+    "eval_model_name": "gpt-4o",
+
+    "_comment_local": "For local mode (backend_mode=local): provide model paths",
+    "clip_model":      "/path/to/clip-vit-large-patch14",
+    "scorer_model":    "/path/to/Q-Scorer-model"
+  }
+}

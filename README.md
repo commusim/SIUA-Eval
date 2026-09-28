@@ -2,7 +2,10 @@
 
 <h1>SIUA: Towards Characterizing Scientific Image Utility and Upgradability</h1>
 
+<p><b>NeurIPS 2026 (ED Track)</b></p>
+
 <p>
+  <img src="https://img.shields.io/badge/NeurIPS%202026-ED%20Track-8b5cf6.svg" alt="NeurIPS 2026 ED Track">
   <a href="https://arxiv.org/abs/2606.03401"><img src="https://img.shields.io/badge/arXiv-2606.03401-b31b1b.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/datasets/commusim-hf/SIUA"><img src="https://img.shields.io/badge/🤗%20Dataset-SIUA-yellow" alt="HuggingFace Dataset"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
@@ -14,6 +17,14 @@
 </b></p>
 
 </div>
+
+---
+
+## News
+
+- **[2026-09]** 🎉 SIUA has been **accepted to NeurIPS 2026 (ED Track)**!
+- **[2026-06]** Paper released on [arXiv:2606.03401](https://arxiv.org/abs/2606.03401).
+- **[2026-06]** Benchmark dataset released on [HuggingFace](https://huggingface.co/datasets/commusim-hf/SIUA).
 
 ---
 
@@ -329,7 +340,7 @@ improve_root/
 
 ## Experimental Results
 
-> Full results and analysis are available in the paper: [arXiv:2606.03401](https://arxiv.org/abs/2606.03401)
+> Full results and analysis are available in the paper (NeurIPS 2026, ED Track): [arXiv:2606.03401](https://arxiv.org/abs/2606.03401)
 
 ---
 

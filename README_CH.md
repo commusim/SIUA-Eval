@@ -2,7 +2,10 @@
 
 <h1>SIUA：科学图像效用与可升级性表征基准</h1>
 
+<p><b>NeurIPS 2026 (ED Track)</b></p>
+
 <p>
+  <img src="https://img.shields.io/badge/NeurIPS%202026-ED%20Track-8b5cf6.svg" alt="NeurIPS 2026 ED Track">
   <a href="https://arxiv.org/abs/2606.03401"><img src="https://img.shields.io/badge/arXiv-2606.03401-b31b1b.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/datasets/commusim-hf/SIUA"><img src="https://img.shields.io/badge/🤗%20数据集-SIUA-yellow" alt="HuggingFace Dataset"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/许可证-MIT-green.svg" alt="License: MIT"></a>
@@ -14,6 +17,14 @@
 </b></p>
 
 </div>
+
+---
+
+## 最新动态
+
+- **[2026-09]** 🎉 SIUA 已被 **NeurIPS 2026（ED Track）** 接收！
+- **[2026-06]** 论文发布于 [arXiv:2606.03401](https://arxiv.org/abs/2606.03401)。
+- **[2026-06]** 基准数据集发布于 [HuggingFace](https://huggingface.co/datasets/commusim-hf/SIUA)。
 
 ---
 
@@ -333,7 +344,7 @@ improve_root/
 
 ## 实验结果
 
-> 完整结果与分析详见论文：[arXiv:2606.03401](https://arxiv.org/abs/2606.03401)
+> 完整结果与分析详见论文（NeurIPS 2026, ED Track）：[arXiv:2606.03401](https://arxiv.org/abs/2606.03401)
 
 ---
 

@@ -369,3 +369,9 @@ improve_root/
 本项目代码遵循 **MIT License**，详情见 [LICENSE](LICENSE)。
 
 SIUA 数据集遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议。
+
+---
+
+## 联系方式
+
+维护者：[李文哲 Wenzhe Li](https://commusim.github.io/)，欢迎提 issue 交流。

@@ -365,3 +365,9 @@ If you find SIUA useful in your research, please cite:
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 The SIUA dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+## Contact
+
+Maintained by [Wenzhe Li](https://commusim.github.io/). Questions and issues are welcome.

@@ -352,7 +352,7 @@ If you find SIUA useful in your research, please cite:
 @article{li2026siua,
   title   = {Towards Characterizing Scientific Image Utility and Upgradability},
   author  = {Li, WenZhe and Yan, Qihang and Chen, Liang and Wang, Junying and
-             Wen, Farong and Guo, Yijin and Li, Chunyi and Zhang, Zicheng and Zhai, Guangtao},
+             Guo, Yijing and Wen, Farong and Li, Chunyi and Zhang, Zicheng and Zhai, Guangtao},
   journal = {arXiv preprint arXiv:2606.03401},
   year    = {2026}
 }
@@ -364,7 +364,7 @@ If you find SIUA useful in your research, please cite:
 
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
-The SIUA dataset is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The SIUA dataset is released under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ---
 

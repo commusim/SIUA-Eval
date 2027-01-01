@@ -356,7 +356,7 @@ improve_root/
 @article{li2026siua,
   title   = {Towards Characterizing Scientific Image Utility and Upgradability},
   author  = {Li, WenZhe and Yan, Qihang and Chen, Liang and Wang, Junying and
-             Wen, Farong and Guo, Yijin and Li, Chunyi and Zhang, Zicheng and Zhai, Guangtao},
+             Guo, Yijing and Wen, Farong and Li, Chunyi and Zhang, Zicheng and Zhai, Guangtao},
   journal = {arXiv preprint arXiv:2606.03401},
   year    = {2026}
 }
@@ -368,7 +368,7 @@ improve_root/
 
 本项目代码遵循 **MIT License**，详情见 [LICENSE](LICENSE)。
 
-SIUA 数据集遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议。
+SIUA 数据集遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议。
 
 ---
 
